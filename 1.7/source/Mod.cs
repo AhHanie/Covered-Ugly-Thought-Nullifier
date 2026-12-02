@@ -25,6 +25,7 @@ namespace CoveredUglyNullifier
         {
             GetSettings<ModSettings>();
             AlphaGenesCompat.Init();
+            FungoidCompat.Init();
             FullyCoveringApparelCache.BuildCache();
             new Harmony("sk.covereduglynullifier").PatchAll();
         }
